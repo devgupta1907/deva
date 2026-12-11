@@ -5,7 +5,6 @@ import Link from "next/link";
 export default function Hero() {
   const meHref = navItems.find((item) => item.label === "Me")?.href || "/me";
 
-
   return (
     <section className="grid items-center gap-10 px-6 py-12 md:grid-cols-2 md:gap-12 md:px-12 md:py-8">
       {/* Text: second on mobile, left on desktop */}
@@ -16,9 +15,14 @@ export default function Hero() {
             <Link href={meHref}>{hero.name}</Link>
           </span>
         </h1>
+
         <p className="mt-6 text-xl md:text-3xl lg:text-4xl">{hero.headline}</p>
         <p className="mt-3 text-base text-white/60 md:text-xl">
-          {hero.subline}
+          {hero.subline.map((line, idx) => (
+            <span key={idx} className="block">
+              {line}
+            </span>
+          ))}
         </p>
       </div>
 
