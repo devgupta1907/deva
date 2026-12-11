@@ -7,15 +7,15 @@ export const navItems = [
 export const hero = {
   name: "Dev",
   headline: "I build APIs and AI tools.",
-  subline: "Developer at Just Apps, working on Book Keeper.",
-  image: "/deva.jpeg",
+  subline: ["Developer at Just Apps", "BS Data Science @ IIT Madras"],
+  image: "/deva.webp",
 };
 
 export const socials = [
   { name: "Instagram", href: "https://www.instagram.com/devgupta1608_/" },
   { name: "GitHub", href: "https://github.com/devgupta1907" },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/devgupta1926/" },
-  { name: "Email", href: "mailto:padmalearners2003@gmail.com" },
+  { name: "Email", href: "mailto:dev.gupta@bookkeeperapp.net" },
 ];
 
 
