@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   title: "Dev Gupta | Backend Developer",
   description:
     "Dev Gupta's personal website and portfolio showcasing backend development projects and skills.",
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

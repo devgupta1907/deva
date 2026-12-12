@@ -21,8 +21,8 @@ export default function Navbar() {
                 href={href}
                 className={`rounded-xl px-4 py-2 text-sm transition ${
                   pathname === href
-  ? "shadow-neu-inset text-white"
-  : "shadow-neu-raised text-white/70 hover:text-white"
+                    ? "shadow-neu-inset text-white"
+                    : "shadow-neu-raised text-white/70 hover:text-white"
                 }`}
               >
                 {label}
