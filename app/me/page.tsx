@@ -3,7 +3,7 @@ export default function MePage() {
   return (
     <section className="mx-auto max-w-3xl px-6 py-16 md:px-12 md:py-24">
       <h1 className="text-4xl font-bold tracking-tight md:text-5xl">
-        Hi, I'm Dev.
+        I'm Dev Gupta.
       </h1>
 
       <div className="mt-8 space-y-6 text-lg leading-relaxed text-white/80">

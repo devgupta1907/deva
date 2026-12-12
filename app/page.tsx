@@ -4,7 +4,7 @@ import { navItems, projects } from "@/config/nav";
 import Link from "next/link";
 
 export default function Home() {
-  const featuredProjects = projects.slice(0, 3);
+  const featuredProjects = projects.filter((p) => p.featured);
   const projectsHref = navItems.find((item) => item.label === "Projects")?.href || "/projects";
 
   return (
