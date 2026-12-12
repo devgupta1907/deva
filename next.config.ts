@@ -23,6 +23,7 @@ const nextConfig: NextConfig = {
   // cacheComponents: true,
   // partialPrefetching: true,
   // output: 'export',
+  agentRules: false,
   poweredByHeader: false,
 
   async headers() {

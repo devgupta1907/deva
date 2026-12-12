@@ -4,13 +4,15 @@ import { projects } from "@/config/nav";
 export default function ProjectsPage() {
   return (
     <section className="px-6 py-12 md:px-12">
+      
       <h1 className="text-4xl font-bold md:text-5xl">Projects</h1>
-
+ 
       <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((p) => (
           <ProjectCard key={p.title} project={p} />
         ))}
       </div>
+
     </section>
   );
 }

@@ -51,3 +51,47 @@ export const projects: Project[] = [
     featured: false
   },
 ];
+
+
+export type StackGroup = {
+  category: string;
+  items: string[];
+};
+
+export const techStack: StackGroup[] = [
+  {
+    category: "Languages & Runtimes",
+    items: ["Python", "Java", "C", "SQL", "Node.js"],
+  },
+  {
+    category: "Backend & Web",
+    items: [
+      "FastAPI",
+      "Flask",
+      "Express",
+      "Vue.js",
+      "REST APIs",
+      "Queue Processing",
+    ],
+  },
+  {
+    category: "AI & Machine Learning",
+    items: [
+      "LangChain",
+      "RAG Pipelines",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+    ],
+  },
+  {
+    category: "Cloud & Infrastructure",
+    items: [
+      "AWS (EC2, S3, RDS, Lambda, SQS, Amplify, IAM)",
+      "GCP (Compute Engine, Cloud Storage, Cloud Run functions, Apache Clusters, IAM)",
+      "Nginx",
+      "GitHub",
+    ],
+  },
+];
