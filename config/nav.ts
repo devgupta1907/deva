@@ -1,3 +1,5 @@
+export const baseUrl = "https://deva.amplify.app";
+
 export const navItems = [
   { label: "Main", href: "/" },
   { label: "Me", href: "/me" },

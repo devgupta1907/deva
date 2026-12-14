@@ -1,5 +1,13 @@
+import type { Metadata } from "next";
 import ProjectCard from "@/components/sections/ProjectCard";
 import { projects } from "@/config/nav";
+
+
+export const metadata: Metadata = {
+  title: "Projects",
+  description:
+    "Selected backend, cloud, and AI engineering projects built by Dev Gupta.",
+};
 
 export default function ProjectsPage() {
   return (

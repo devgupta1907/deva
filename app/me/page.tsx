@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import { socials, techStack } from "@/config/nav";
 import TechCard from "@/components/sections/TechCard";
+
+export const metadata: Metadata = {
+  title: "Me",
+  description:
+    "About Dev Gupta — Technical Engineer working on backend APIs, cloud infrastructure, and AI tooling.",
+};
 
 export default function MePage() {
   return (
@@ -23,8 +30,7 @@ export default function MePage() {
             e-invoicing systems, working across APIs, UI, and queue processing.
           </p>
           <p>
-            Alongside, I'm pursuing BS in Data Science and Applications at IIT
-            Madras.
+            Alongside work, I've completed my B.Sc. in Programming and Data Science from IIT Madras and am currently extending it to the BS degree.
           </p>
         </div>
       </div>
