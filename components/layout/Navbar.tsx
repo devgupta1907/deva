@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { navItems } from "@/config/nav";
+import TerminalOverlay from "@/components/terminal/TerminalOverlay";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -29,6 +30,7 @@ export default function Navbar() {
               </Link>
             </li>
           ))}
+          <TerminalOverlay />
         </ul>
       </nav>
     </header>

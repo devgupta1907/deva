@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
-import { socials, techStack } from "@/config/nav";
 import TechCard from "@/components/sections/TechCard";
+import { portfolioRepo } from "@/lib/repositories";
+
+const [socials, techStack] = await Promise.all([
+  portfolioRepo.getSocials(),
+  portfolioRepo.getStack(),
+]);
+
 
 export const metadata: Metadata = {
   title: "Me",

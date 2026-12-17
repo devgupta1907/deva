@@ -1,14 +1,19 @@
 @import "tailwindcss";
 
 @theme {
-   --color-surface: #1a1a1f;
---color-brand-purple: #a78bfa;
---color-brand-pink: #e879f9;
---color-brand-blue: #60a5fa;
---color-brand-white: #f5f5f5;
+  --color-surface: #1a1a1f;
+  --color-brand-purple: #a78bfa;
+  --color-brand-pink: #e879f9;
+  --color-brand-blue: #60a5fa;
+  --color-brand-white: #f5f5f5;
 
   --shadow-neu-raised: 6px 6px 12px #121216, -6px -6px 12px #22222a;
   --shadow-neu-inset: inset 4px 4px 8px #121216, inset -4px -4px 8px #22222a;
+}
+
+@theme inline {
+  --font-sans: var(--font-space-grotesk), sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
 }
 
 @layer base {
@@ -16,7 +21,7 @@
     color-scheme: dark;
   }
   body {
-    @apply bg-surface text-brand-white;
+    @apply bg-surface font-sans text-brand-white;
   }
 }
 
@@ -30,4 +35,3 @@
     auto;
   }
 }
- 

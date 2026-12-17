@@ -1,7 +1,10 @@
 import Hero from "@/components/sections/Hero";
 import ProjectCard from "@/components/sections/ProjectCard";
-import { navItems, projects } from "@/config/nav";
+import { navItems } from "@/config/nav";
 import Link from "next/link";
+import { portfolioRepo } from "@/lib/repositories";
+
+const projects = await portfolioRepo.getProjects();
 
 export default function Home() {
   const featuredProjects = projects.filter((p) => p.featured);

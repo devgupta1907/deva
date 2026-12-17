@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import ProjectCard from "@/components/sections/ProjectCard";
-import { projects } from "@/config/nav";
+import { portfolioRepo } from "@/lib/repositories";
 
+const projects = await portfolioRepo.getProjects();
 
 export const metadata: Metadata = {
   title: "Projects",

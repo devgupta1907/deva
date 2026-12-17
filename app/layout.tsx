@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
-import { Space_Grotesk } from "next/font/google";
+import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
-import { baseUrl, socials } from "@/config/nav";
+import { baseUrl } from "@/config/nav";
+import { portfolioRepo } from "@/lib/repositories";
+
+const socials = await portfolioRepo.getSocials();
  
 const mainFont = Space_Grotesk({ subsets: ["latin"] });
 
@@ -50,11 +53,21 @@ const jsonLd = {
     .map((s) => s.href),
 };
 
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-space-grotesk",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains-mono",
+});
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`}>
       <body
-        className={`${mainFont.className} flex min-h-screen flex-col bg-surface text-brand-white antialiased`}
+        className="flex min-h-screen flex-col font-sans bg-surface text-brand-white antialiased"
       >
         <script
           type="application/ld+json"

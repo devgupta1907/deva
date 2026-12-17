@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { FaPlay } from "react-icons/fa6";
 import VideoModal from "@/components/ui/VideoModal";
-import type { Project } from "@/config/nav";
+import type { Project } from "@/lib/domain/types";
 
 export default function ProjectCard({ project }: { project: Project }) {
   const [playing, setPlaying] = useState(false);
