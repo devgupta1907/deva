@@ -4,6 +4,7 @@ export const navItems = [
   { label: "Main", href: "/" },
   { label: "Me", href: "/me" },
   { label: "Projects", href: "/projects" },
+  { label: "Labs", href: "/labs" }
 ];
 
 export const hero = {
