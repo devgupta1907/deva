@@ -10,28 +10,36 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 bg-surface">
-      <nav className="flex items-center justify-between px-6 py-4 md:px-12">
+      <nav className="flex flex-wrap items-center justify-between gap-y-3 px-4 py-4 sm:flex-nowrap sm:px-6 md:px-12">
         <Link href="/" className="text-xl font-bold text-white">
           DevaM
         </Link>
 
-        <ul className="flex gap-3">
-          {navItems.map(({ label, href }) => (
-            <li key={href}>
-              <Link
-                href={href}
-                className={`rounded-xl px-4 py-2 text-sm transition ${
-                  pathname === href
-                    ? "shadow-neu-inset text-white"
-                    : "shadow-neu-raised text-white/70 hover:text-white"
-                }`}
-              >
-                {label}
-              </Link>
-            </li>
-          ))}
-          <TerminalOverlay />
+        <ul className="order-3 flex w-full items-center justify-center gap-2 sm:order-2 sm:ml-auto sm:mr-3 sm:w-auto sm:gap-3">
+          {navItems.map(({ label, href }) => {
+            const isActive =
+              href === "/" ? pathname === "/" : pathname.startsWith(href);
+
+            return (
+              <li key={href}>
+                <Link
+                  href={href}
+                  className={`inline-block rounded-xl px-3 py-1.5 text-xs transition sm:px-4 sm:py-2 sm:text-sm ${
+                    isActive
+                      ? "shadow-neu-inset text-white"
+                      : "shadow-neu-raised text-white/70 hover:text-white"
+                  }`}
+                >
+                  {label}
+                </Link>
+              </li>
+            );
+          })}
         </ul>
+
+        <div className="order-2 sm:order-3">
+          <TerminalOverlay />
+        </div>
       </nav>
     </header>
   );

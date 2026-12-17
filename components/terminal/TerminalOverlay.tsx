@@ -14,7 +14,7 @@ type LogEntry = {
 const WELCOME_LOG: LogEntry = {
   id: 0,
   lines: [
-    "Welcome to dev@portfolio.",
+    "Welcome to deva@termX.",
     "Type 'help' to see available commands, or click a shortcut below.",
   ],
 };
