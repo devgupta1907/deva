@@ -24,7 +24,7 @@ import {
   FaChartLine,
   FaBrain,
 } from "react-icons/fa6";
-import type { StackGroup } from "@/config/nav";
+import type { StackGroup } from "@/lib/domain/types";
 
 type TechIconEntry = {
   icon: IconType;

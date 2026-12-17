@@ -1,6 +1,8 @@
 import type { IconType } from "react-icons";
 import { FaEnvelope, FaGithub, FaInstagram, FaLinkedinIn } from "react-icons/fa6";
-import { socials } from "@/config/nav";
+import { portfolioRepo } from "@/lib/repositories";
+
+const socials = await portfolioRepo.getSocials();
 
 // Maps the names in config to the actual icons
 const icons: Record<string, IconType> = {

@@ -3,7 +3,10 @@ import { Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
-import { baseUrl, socials } from "@/config/nav";
+import { baseUrl } from "@/config/nav";
+import { portfolioRepo } from "@/lib/repositories";
+
+const socials = await portfolioRepo.getSocials();
  
 const mainFont = Space_Grotesk({ subsets: ["latin"] });
 
