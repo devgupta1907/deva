@@ -216,7 +216,7 @@ export default function JsonWorkbench() {
 
     {/* Error Banner */}
     {error && (
-      <div className="mb-6 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 font-mono text-xs text-red-300">
+      <div className="mb-6 break-words rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 font-mono text-xs text-red-300">
         {error}
       </div>
     )}
@@ -224,7 +224,7 @@ export default function JsonWorkbench() {
     {/* Side-by-Side Workspace */}
     <div className="grid gap-6 lg:grid-cols-2">
       {/* Input Pane */}
-      <div className="flex flex-col">
+      <div className="flex min-w-0 flex-col">
         <div className="mb-3 flex h-8 items-center justify-between font-mono text-xs text-white/50">
           <span>RAW INPUT</span>
           <span>{input.length} chars</span>
@@ -239,7 +239,7 @@ export default function JsonWorkbench() {
       </div>
 
       {/* Output Pane */}
-      <div className="flex flex-col">
+      <div className="flex min-w-0 flex-col">
         <div className="mb-3 flex h-8 items-center justify-between font-mono text-xs text-white/50">
           <span>OUTPUT</span>
           <button
