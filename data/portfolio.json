@@ -81,6 +81,18 @@
       "title": "Reducing Stock Wastage & Increasing Profitability of a Sweets Shop - Business Data Analysis",
       "description": "An independent research project in which I reached out to a business, identified key issues, collected & cleaned the data, analyzed it, and provided novel insights to the stakeholder.",
       "featured": false
+    },
+    {
+      "title": "AI Sales Register Analysis",
+      "kind": "professional",
+      "description": "Developed an AI-powered tool that analyzes sales registers and generates useful business insights using Node.js, LangChain, and Google Gemini. \n\nIt calculates key metrics such as profit margins, outstanding payments, ageing, and customer risk, then uses AI to turn the data into easy-to-understand summaries. \n\nI also implemented evidence checks, 24-hour caching, and AI token tracking to improve reliability and performance.",
+      "tech": ["Node.js", "LangChain", "Google Gemini", "Caching"]
+    },
+    {
+      "title": "AI Bank Reconciliation Engine",
+      "kind": "professional",
+      "description": "Developed an AI-assisted bank reconciliation system integrated into Book Keeper’s Windows desktop application. \n\nIt matches bank transactions with accounting entries using date and amount matching, with an optional AI mode powered by Google Gemini for PDF extraction and smarter transaction matching. \n\nAlong with that, I implemented a review workflow and a WebView2–VB.NET bridge to create missing vouchers directly in the desktop app, along with AI token estimation and credit tracking.",
+      "tech": ["Node.js", "Express", "EJS", "LangChain", "Google Gemini", "WebView2"]
     }
   ]
 }
