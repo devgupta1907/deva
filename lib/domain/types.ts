@@ -24,6 +24,7 @@ export type Project = {
   description: string;
   video?: string;
   featured?: boolean;
+  kind?: "professional" | "personal";
 };
 
 export type StackGroup = {
